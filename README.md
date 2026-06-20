@@ -134,6 +134,7 @@ Gamaleldin F Elsayed & John P Cunningham  Nature 2022 [paper](https://www.nature
 2. **TheBioProgrammingLab：combines mammalian synthetic biology with de novo protein design** [Link](https://chenlab.org/)
 
 #### DevTools
+1. **HEDGEHOG: Stage-based evaluation pipeline for generative molecular design** [Link](https://github.com/LigandPro/hedgehog)
 1. **STK: a Python library which allows construction and manipulation of complex molecules, as well as automatic molecular design, and the creation of molecular, and molecular property, databases** [Link](https://stk.readthedocs.io/en/stable/index.html#)
 2. **exmol: Explainer for black box models that predict molecule properties** [Link](https://github.com/ur-whitelab/exmol)
 3. **ChemicalX: A Deep Learning Library for Drug Pair Scoring** [Link](https://arxiv.org/abs/2202.05240)
