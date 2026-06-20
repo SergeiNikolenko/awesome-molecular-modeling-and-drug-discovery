@@ -8,6 +8,7 @@
 - [Table of Contents](#table-of-contents)
 - [Resources](#resources)
 	- [Research articles](#research-articles)
+		- [Year 2025](#year-2025)
 		- [Year 2022](#year-2022)
 		- [Year 2021](#year-2021)
 		- [Year 2020](#year-2020)
@@ -26,6 +27,10 @@
 ## Resources 
 
 ### Research articles
+#### Year 2025
+1. **Matcha: Multi-Stage Riemannian Flow Matching for Accurate and Physically Valid Molecular Docking**  
+Daria Frolova, Talgat Daulbaev, Egor Sevriugov, Sergei A. Nikolenko, Dmitry N. Ivankov, Ivan Oseledets, Marina A. Pak arXiv 2025 [paper](https://arxiv.org/abs/2510.14586) [code](https://github.com/LigandPro/Matcha)
+
 #### Year 2022
 1. **Independent SE(3)-Equivariant Models for End-to-End Rigid Protein Docking**  
 Octavian-Eugen Ganea, Xinyuan Huang, Charlotte Bunne, etc, ... ICLR 2022 [paper](https://openreview.net/forum?id=GQjaI9mLet)
